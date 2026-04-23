@@ -1,0 +1,22 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { margin: 0; background-color: #f4f7f6; color: #333; }
+.login-container { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+.app-container { padding: 20px; max-width: 1200px; margin: 0 auto; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+.create-note-form { margin-bottom: 20px; display: flex; gap: 10px; }
+.create-note-form input { flex: 1; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px; }
+button { padding: 10px 15px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #0056b3; }
+.delete-btn { background: #dc3545; padding: 5px 10px; }
+.delete-btn:hover { background: #a71d2a; }
+.notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 20px; }
+.note-card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.note-header { display: flex; justify-content: space-between; align-items: center; }
+.note-meta { display: flex; flex-direction: column; gap: 10px; margin: 15px 0; padding: 10px; background: #f9f9f9; border-radius: 4px; }
+.note-meta label { display: flex; justify-content: space-between; font-size: 14px; font-weight: bold;}
+.note-meta input { padding: 5px; border: 1px solid #ccc; border-radius: 4px; }
+.section-block { margin-top: 15px; border-left: 3px solid #007bff; padding-left: 10px; }
+.section-title { width: 100%; font-weight: bold; margin-bottom: 5px; border: none; outline: none; font-size: 16px; }
+textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; resize: vertical; }
+.add-section-btn { margin-top: 15px; width: 100%; background: #28a745; }
+.add-section-btn:hover { background: #1e7e34; }
